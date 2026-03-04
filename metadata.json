@@ -1,0 +1,5 @@
+{
+  "name": "AptiTest Pro",
+  "description": "A browser-based competitive aptitude test platform with real-time leaderboard and admin controls.",
+  "requestFramePermissions": []
+}
